@@ -23,124 +23,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:011804391f6f3bfd@gratis-freising
-DTSTAMP:20261129T120417Z
-DTSTART;VALUE=DATE:20260919
-DTEND;VALUE=DATE:20261130
-SUMMARY:Artists in Motion
-LOCATION:Schafhof — Europäisches Künstlerhaus — Am Schafhof 1\, 85354
-  Freising
-DESCRIPTION:Künstlerinnen und Künstler aus Belgien\, Deutschland\, Frankr
- eich\, Italien und Schottland zeigen interdisziplinäre Werke zum Jahresth
- ema „Spiel und Zufall“. Die Ausstellung umfasst Malerei\, Fotografie\,
-  Video\, Skulptur und interaktive Installationen und fördert den europäi
- schen Kunstaustausch.\n\nEintritt: Eintritt frei (Quelle nennt: frei)\nBel
- eg: "Der Eintritt in die Ausstellung und zu den Begleitprogrammen ist kost
- enlos."\nSicherheit: hoch\n\nVeranstalter: Schafhof Kunstforum\nKategorie:
-  Kunst\nZielgruppe: Alle\nDrinnen/Draussen: drinnen\n\nQuelle: https://www
- .schafhof-kunstforum.de/Aktuell/Veranstaltungskalender/Artists-in-Motion.p
- hp?object=tx\,3432.13&ModID=11&FID=3957.58.1&NavID=2615.43&La=1&kat=2615.7
- %2C2615.25%2C2615.16%2C2615.18%2C2615.4%2C2615.20%2C2615.28%2C2615.27%2C26
- 15.19%2C2615.26%2C2615.21%2C2615.22%2C2615.14%2C2615.68&max=25
-URL:https://www.schafhof-kunstforum.de/Aktuell/Veranstaltungskalender/Artis
- ts-in-Motion.php?object=tx\,3432.13&ModID=11&FID=3957.58.1&NavID=2615.43&L
- a=1&kat=2615.7%2C2615.25%2C2615.16%2C2615.18%2C2615.4%2C2615.20%2C2615.28%
- 2C2615.27%2C2615.19%2C2615.26%2C2615.21%2C2615.22%2C2615.14%2C2615.68&max=
- 25
-CATEGORIES:Kunst
-END:VEVENT
-BEGIN:VEVENT
-UID:09c26f37a06c81b7@gratis-freising
-DTSTAMP:20261129T120417Z
-DTSTART;VALUE=DATE:20260919
-DTEND;VALUE=DATE:20261130
-SUMMARY:Ausstellung Artists in Motion
-LOCATION:Schafhof — Europäisches Künstlerhaus — Am Schafhof 1\, 85354
-  Freising
-DESCRIPTION:Kunstschaffende aus fünf europäischen Ländern präsentieren 
- interdisziplinäre Werke zum Jahresthema 'Spiel und Zufall'. Gezeigt werde
- n Malerei\, Fotografie\, Skulptur\, interaktive Installationen und Konzept
- kunst.\n\nEintritt: Eintritt frei (Quelle nennt: frei)\nBeleg: "Der Eintri
- tt in die Ausstellung und zu den Begleitprogrammen ist kostenlos."\nSicher
- heit: hoch\n\nVeranstalter: Schafhof Kunstforum\nKategorie: Kunst\nZielgru
- ppe: Alle\nDrinnen/Draussen: drinnen\n\nQuelle: https://www.schafhof-kunst
- forum.de/Aktuell/Veranstaltungskalender/Artists-in-Motion.php?object=tx\,3
- 432.13&ModID=11&FID=3957.58.1&NavID=2615.43&La=1&kat=2615.7%2C2615.25%2C26
- 15.16%2C2615.18%2C2615.4%2C2615.20%2C2615.28%2C2615.27%2C2615.19%2C2615.26
- %2C2615.21%2C2615.22%2C2615.14%2C2615.68&max=25
-URL:https://www.schafhof-kunstforum.de/Aktuell/Veranstaltungskalender/Artis
- ts-in-Motion.php?object=tx\,3432.13&ModID=11&FID=3957.58.1&NavID=2615.43&L
- a=1&kat=2615.7%2C2615.25%2C2615.16%2C2615.18%2C2615.4%2C2615.20%2C2615.28%
- 2C2615.27%2C2615.19%2C2615.26%2C2615.21%2C2615.22%2C2615.14%2C2615.68&max=
- 25
-CATEGORIES:Kunst
-END:VEVENT
-BEGIN:VEVENT
-UID:80d5dfbb945b413f@gratis-freising
-DTSTAMP:20261129T120417Z
-DTSTART;VALUE=DATE:20260919
-DTEND;VALUE=DATE:20261130
-SUMMARY:Maotik: ZufallsBlüten
-LOCATION:Schafhof — Europäisches Künstlerhaus — Am Schafhof 1\, 85354
-  Freising
-DESCRIPTION:Die interaktive Installation „Bloom“ reagiert auf die Beweg
- ungen des Publikums und erzeugt digitale Blumen\, die eine Klangkompositio
- n erzeugen. Die Arbeit verbindet Kunst\, Wissenschaft und Technologie und 
- untersucht die Kommunikation zwischen Mensch und digitaler Welt durch Bewe
- gung.\n\nEintritt: Eintritt frei (Quelle nennt: frei)\nBeleg: "Der Eintrit
- t in die Ausstellung und zu den Begleitprogrammen ist kostenlos."\nSicherh
- eit: hoch\n\nVeranstalter: Schafhof Kunstforum\nKategorie: Kunst\nZielgrup
- pe: Alle\nDrinnen/Draussen: drinnen\n\nQuelle: https://www.schafhof-kunstf
- orum.de/Aktuell/Veranstaltungskalender/Maotik-ZufallsBl%C3%BCten.php?objec
- t=tx\,3432.13&ModID=11&FID=3957.59.1&NavID=2615.43&La=1&kat=2615.7%2C2615.
- 25%2C2615.16%2C2615.18%2C2615.4%2C2615.20%2C2615.28%2C2615.27%2C2615.19%2C
- 2615.26%2C2615.21%2C2615.22%2C2615.14%2C2615.68&max=25\nAuch bei: https://
- www.schafhof-kunstforum.de/Aktuell/Veranstaltungskalender/Artists-in-Motio
- n.php?object=tx\,3432.13&ModID=11&FID=3957.58.1&NavID=2615.43&La=1&kat=261
- 5.7%2C2615.25%2C2615.16%2C2615.18%2C2615.4%2C2615.20%2C2615.28%2C2615.27%2
- C2615.19%2C2615.26%2C2615.21%2C2615.22%2C2615.14%2C2615.68&max=25\nAuch be
- i: https://www.schafhof-kunstforum.de/Aktuell/Veranstaltungskalender/Charl
- y-Ann-Cobdak-MaschinenSpiel.php?object=tx\,3432.13&ModID=11&FID=3957.60.1&
- NavID=2615.43&La=1&kat=2615.7%2C2615.25%2C2615.16%2C2615.18%2C2615.4%2C261
- 5.20%2C2615.28%2C2615.27%2C2615.19%2C2615.26%2C2615.21%2C2615.22%2C2615.14
- %2C2615.68&max=25
-URL:https://www.schafhof-kunstforum.de/Aktuell/Veranstaltungskalender/Maoti
- k-ZufallsBl%C3%BCten.php?object=tx\,3432.13&ModID=11&FID=3957.59.1&NavID=2
- 615.43&La=1&kat=2615.7%2C2615.25%2C2615.16%2C2615.18%2C2615.4%2C2615.20%2C
- 2615.28%2C2615.27%2C2615.19%2C2615.26%2C2615.21%2C2615.22%2C2615.14%2C2615
- .68&max=25
-CATEGORIES:Kunst
-END:VEVENT
-BEGIN:VEVENT
-UID:c0693b3213e24c2a@gratis-freising
-DTSTAMP:20261129T120417Z
-DTSTART;VALUE=DATE:20260919
-DTEND;VALUE=DATE:20261130
-SUMMARY:Ausstellung Maotik: ZufallsBlüten
-LOCATION:Schafhof — Europäisches Künstlerhaus — Am Schafhof 1\, 85354
-  Freising
-DESCRIPTION:Interaktive Installation des französischen Digitalkünstlers M
- AOTIK. Das Publikum erzeugt durch Handbewegungen digitale Blumen und Klang
- kompositionen. Die Arbeit untersucht menschliche Bewegungsabläufe und neu
- e Interaktionsformen mit Computern.\n\nEintritt: Eintritt frei (Quelle nen
- nt: frei)\nBeleg: "Der Eintritt in die Ausstellung und zu den Begleitprogr
- ammen ist kostenlos."\nSicherheit: hoch\n\nVeranstalter: Schafhof Kunstfor
- um\nKategorie: Kunst\nZielgruppe: Alle\nDrinnen/Draussen: drinnen\n\nQuell
- e: https://www.schafhof-kunstforum.de/Aktuell/Veranstaltungskalender/Maoti
- k-ZufallsBl%C3%BCten.php?object=tx\,3432.13&ModID=11&FID=3957.59.1&NavID=2
- 615.43&La=1&kat=2615.7%2C2615.25%2C2615.16%2C2615.18%2C2615.4%2C2615.20%2C
- 2615.28%2C2615.27%2C2615.19%2C2615.26%2C2615.21%2C2615.22%2C2615.14%2C2615
- .68&max=25
-URL:https://www.schafhof-kunstforum.de/Aktuell/Veranstaltungskalender/Maoti
- k-ZufallsBl%C3%BCten.php?object=tx\,3432.13&ModID=11&FID=3957.59.1&NavID=2
- 615.43&La=1&kat=2615.7%2C2615.25%2C2615.16%2C2615.18%2C2615.4%2C2615.20%2C
- 2615.28%2C2615.27%2C2615.19%2C2615.26%2C2615.21%2C2615.22%2C2615.14%2C2615
- .68&max=25
-CATEGORIES:Kunst
-END:VEVENT
-BEGIN:VEVENT
 UID:dd2f2b5641726fa9@gratis-freising
-DTSTAMP:20261129T120417Z
+DTSTAMP:20261130T135146Z
 DTSTART;TZID=Europe/Berlin:20261201T190000
 DTEND;TZID=Europe/Berlin:20261201T190000
 SUMMARY:Bier & Stricken
@@ -158,7 +42,7 @@ CATEGORIES:Familie
 END:VEVENT
 BEGIN:VEVENT
 UID:4f4f7d9118262d80@gratis-freising
-DTSTAMP:20261129T120417Z
+DTSTAMP:20261130T135146Z
 DTSTART;TZID=Europe/Berlin:20261202T080000
 DTEND;TZID=Europe/Berlin:20261202T170000
 SUMMARY:Forró – Tanzabend (Spende)
@@ -174,7 +58,7 @@ CATEGORIES:Sport
 END:VEVENT
 BEGIN:VEVENT
 UID:57463acfa527e414@gratis-freising
-DTSTAMP:20261129T120417Z
+DTSTAMP:20261130T135146Z
 DTSTART;TZID=Europe/Berlin:20261205T090000
 DTEND;TZID=Europe/Berlin:20261205T160000
 SUMMARY:Holzwerken für Einsteiger*innen (vermutlich frei)
@@ -193,7 +77,7 @@ CATEGORIES:Sonstiges
 END:VEVENT
 BEGIN:VEVENT
 UID:ee477e5da391da09@gratis-freising
-DTSTAMP:20261129T120417Z
+DTSTAMP:20261130T135146Z
 DTSTART;TZID=Europe/Berlin:20261205T200000
 DTEND;TZID=Europe/Berlin:20261205T200000
 SUMMARY:Abtanzparty zu Rock und Pop querbeet
@@ -212,7 +96,7 @@ CATEGORIES:Sport
 END:VEVENT
 BEGIN:VEVENT
 UID:6bd952803544b4d1@gratis-freising
-DTSTAMP:20261129T120417Z
+DTSTAMP:20261130T135146Z
 DTSTART;TZID=Europe/Berlin:20261206T150000
 DTEND;TZID=Europe/Berlin:20261206T170000
 SUMMARY:Sankt Nikolaus im Weltwald
@@ -235,7 +119,7 @@ CATEGORIES:Fest
 END:VEVENT
 BEGIN:VEVENT
 UID:a0e775cc011915ca@gratis-freising
-DTSTAMP:20261129T120417Z
+DTSTAMP:20261130T135146Z
 DTSTART;TZID=Europe/Berlin:20261207T190000
 DTEND;TZID=Europe/Berlin:20261207T190000
 SUMMARY:Solarstrom selbst erzeugen mit PV-Kleinstanlagen - ONLINE
@@ -256,7 +140,7 @@ CATEGORIES:Vortrag
 END:VEVENT
 BEGIN:VEVENT
 UID:635ef2072c914c18@gratis-freising
-DTSTAMP:20261129T120417Z
+DTSTAMP:20261130T135146Z
 DTSTART;TZID=Europe/Berlin:20261208T183000
 DTEND;TZID=Europe/Berlin:20261208T183000
 SUMMARY:Demografie vs. Geldbeutel: Warum wir über die Rente sprechen sollt
@@ -277,7 +161,7 @@ CATEGORIES:Vortrag
 END:VEVENT
 BEGIN:VEVENT
 UID:619fbcdba1cbbbf6@gratis-freising
-DTSTAMP:20261129T120417Z
+DTSTAMP:20261130T135146Z
 DTSTART;TZID=Europe/Berlin:20261211T190000
 DTEND;TZID=Europe/Berlin:20261211T210000
 SUMMARY:Vernissage Charly-Ann Cobdak: MaschinenSpiel
@@ -304,7 +188,7 @@ CATEGORIES:Kunst
 END:VEVENT
 BEGIN:VEVENT
 UID:0d13b49c0e7807ea@gratis-freising
-DTSTAMP:20261129T120417Z
+DTSTAMP:20261130T135146Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20270301
 SUMMARY:Ausstellung Charly-Ann Cobdak: MaschinenSpiel
@@ -330,7 +214,7 @@ CATEGORIES:Kunst
 END:VEVENT
 BEGIN:VEVENT
 UID:d024ca4fc3269f7c@gratis-freising
-DTSTAMP:20261129T120417Z
+DTSTAMP:20261130T135146Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20270301
 SUMMARY:Charly-Ann Cobdak: MaschinenSpiel
@@ -357,7 +241,7 @@ CATEGORIES:Kunst
 END:VEVENT
 BEGIN:VEVENT
 UID:eb82fc87c5d18335@gratis-freising
-DTSTAMP:20261129T120417Z
+DTSTAMP:20261130T135146Z
 DTSTART;TZID=Europe/Berlin:20261212T150000
 DTEND;TZID=Europe/Berlin:20261212T180000
 SUMMARY:Repair Café
@@ -378,7 +262,7 @@ CATEGORIES:Familie
 END:VEVENT
 BEGIN:VEVENT
 UID:0076af3e2a40bcc6@gratis-freising
-DTSTAMP:20261129T120417Z
+DTSTAMP:20261130T135146Z
 DTSTART;TZID=Europe/Berlin:20261217T200000
 DTEND;TZID=Europe/Berlin:20261217T200000
 SUMMARY:Weihnachtliches Kneipensingen
