@@ -23,42 +23,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:dd2f2b5641726fa9@gratis-freising
-DTSTAMP:20261201T211602Z
-DTSTART;TZID=Europe/Berlin:20261201T190000
-DTEND;TZID=Europe/Berlin:20261201T190000
-SUMMARY:Bier & Stricken
-LOCATION:Furtnerbräu — Obere Hauptstr. 42\, 85354 Freising
-DESCRIPTION:Ein gemütlicher Abend zum Stricken\, Ratschen und Biertrinken 
- für Jung und Alt. Jeden ersten Dienstag im Monat – auch für Anfänger 
- und Häkelende geeignet.\n\nEintritt: Eintritt frei (Quelle nennt: frei)\n
- Beleg: "Keine Preisangabe auf der Seite. Annahme laut quellen.yml: bei „
- Furtner Freising“ gilt dann „frei“."\nSicherheit: hoch\n\nKategorie:
-  Familie\nZielgruppe: Alle\n\nQuelle: https://www.furtner-freising.de/vera
- nstaltung/bier-stricken/\nBild: https://www.furtner-freising.de/wp-content
- /uploads/2026/03/665ea85dc3ced_1717479517-scaled.jpg
-URL:https://www.furtner-freising.de/veranstaltung/bier-stricken/
-CATEGORIES:Familie
-END:VEVENT
-BEGIN:VEVENT
-UID:4f4f7d9118262d80@gratis-freising
-DTSTAMP:20261201T211602Z
-DTSTART;TZID=Europe/Berlin:20261202T080000
-DTEND;TZID=Europe/Berlin:20261202T170000
-SUMMARY:Forró – Tanzabend (Spende)
-LOCATION:Furtnerbräu — Obere Hauptstr. 42\, 85354 Freising
-DESCRIPTION:Ein traditioneller Paartanz aus Brasilien mit Schnupper-Worksho
- p von 20:00 bis 20:30 und Open Dance ab 20:30. Ein lebendiger und verspiel
- ter Tanzstil\, der zum Ausprobieren einlädt.\n\nEintritt: Spende erbeten 
- (Quelle nennt: spende)\nBeleg: "Eintritt frei! Spende erwünscht!"\nSicher
- heit: hoch\n\nKategorie: Sport\nZielgruppe: Alle\n\nQuelle: https://www.fu
- rtner-freising.de/veranstaltung/forro-tanzabend/
-URL:https://www.furtner-freising.de/veranstaltung/forro-tanzabend/
-CATEGORIES:Sport
-END:VEVENT
-BEGIN:VEVENT
 UID:57463acfa527e414@gratis-freising
-DTSTAMP:20261201T211602Z
+DTSTAMP:20261203T022823Z
 DTSTART;TZID=Europe/Berlin:20261205T090000
 DTEND;TZID=Europe/Berlin:20261205T160000
 SUMMARY:Holzwerken für Einsteiger*innen (vermutlich frei)
@@ -77,7 +43,7 @@ CATEGORIES:Sonstiges
 END:VEVENT
 BEGIN:VEVENT
 UID:ee477e5da391da09@gratis-freising
-DTSTAMP:20261201T211602Z
+DTSTAMP:20261203T022823Z
 DTSTART;TZID=Europe/Berlin:20261205T200000
 DTEND;TZID=Europe/Berlin:20261205T200000
 SUMMARY:Abtanzparty zu Rock und Pop querbeet
@@ -96,7 +62,7 @@ CATEGORIES:Sport
 END:VEVENT
 BEGIN:VEVENT
 UID:6bd952803544b4d1@gratis-freising
-DTSTAMP:20261201T211602Z
+DTSTAMP:20261203T022823Z
 DTSTART;TZID=Europe/Berlin:20261206T150000
 DTEND;TZID=Europe/Berlin:20261206T170000
 SUMMARY:Sankt Nikolaus im Weltwald
@@ -119,7 +85,7 @@ CATEGORIES:Fest
 END:VEVENT
 BEGIN:VEVENT
 UID:a0e775cc011915ca@gratis-freising
-DTSTAMP:20261201T211602Z
+DTSTAMP:20261203T022823Z
 DTSTART;TZID=Europe/Berlin:20261207T190000
 DTEND;TZID=Europe/Berlin:20261207T190000
 SUMMARY:Solarstrom selbst erzeugen mit PV-Kleinstanlagen - ONLINE
@@ -140,7 +106,7 @@ CATEGORIES:Vortrag
 END:VEVENT
 BEGIN:VEVENT
 UID:635ef2072c914c18@gratis-freising
-DTSTAMP:20261201T211602Z
+DTSTAMP:20261203T022823Z
 DTSTART;TZID=Europe/Berlin:20261208T183000
 DTEND;TZID=Europe/Berlin:20261208T183000
 SUMMARY:Demografie vs. Geldbeutel: Warum wir über die Rente sprechen sollt
@@ -161,7 +127,7 @@ CATEGORIES:Vortrag
 END:VEVENT
 BEGIN:VEVENT
 UID:619fbcdba1cbbbf6@gratis-freising
-DTSTAMP:20261201T211602Z
+DTSTAMP:20261203T022823Z
 DTSTART;TZID=Europe/Berlin:20261211T190000
 DTEND;TZID=Europe/Berlin:20261211T210000
 SUMMARY:Vernissage Charly-Ann Cobdak: MaschinenSpiel
@@ -188,7 +154,7 @@ CATEGORIES:Kunst
 END:VEVENT
 BEGIN:VEVENT
 UID:0d13b49c0e7807ea@gratis-freising
-DTSTAMP:20261201T211602Z
+DTSTAMP:20261203T022823Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20270301
 SUMMARY:Ausstellung Charly-Ann Cobdak: MaschinenSpiel
@@ -214,7 +180,7 @@ CATEGORIES:Kunst
 END:VEVENT
 BEGIN:VEVENT
 UID:d024ca4fc3269f7c@gratis-freising
-DTSTAMP:20261201T211602Z
+DTSTAMP:20261203T022823Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20270301
 SUMMARY:Charly-Ann Cobdak: MaschinenSpiel
@@ -241,7 +207,7 @@ CATEGORIES:Kunst
 END:VEVENT
 BEGIN:VEVENT
 UID:eb82fc87c5d18335@gratis-freising
-DTSTAMP:20261201T211602Z
+DTSTAMP:20261203T022823Z
 DTSTART;TZID=Europe/Berlin:20261212T150000
 DTEND;TZID=Europe/Berlin:20261212T180000
 SUMMARY:Repair Café
@@ -262,7 +228,7 @@ CATEGORIES:Familie
 END:VEVENT
 BEGIN:VEVENT
 UID:0076af3e2a40bcc6@gratis-freising
-DTSTAMP:20261201T211602Z
+DTSTAMP:20261203T022823Z
 DTSTART;TZID=Europe/Berlin:20261217T200000
 DTEND;TZID=Europe/Berlin:20261217T200000
 SUMMARY:Weihnachtliches Kneipensingen
