@@ -333,38 +333,6 @@
       "manuell_bestaetigt": false
     },
     {
-      "titel": "Forró – Tanzabend",
-      "beginn": "2026-11-04T20:00:00",
-      "ende": "2026-11-04T20:00:00",
-      "ganztaegig": false,
-      "ort_name": "Furtnerbräu",
-      "ort_adresse": "Obere Hauptstr. 42, 85354 Freising",
-      "veranstalter": null,
-      "anmeldung_noetig": false,
-      "anmeldung_url": null,
-      "bild_url": "https://www.furtner-freising.de/wp-content/uploads/2026/03/6982f10e2a39f_1770189070.jpg",
-      "quelle_url": "https://www.furtner-freising.de/veranstaltung/1511/",
-      "beschreibung": "Ein traditioneller Paartanz aus Brasilien mit Schnupper-Workshop von 20:00 bis 20:30 und Open Dance ab 20:30. Ein lebendiger und verspielter Tanzstil, der zum Ausprobieren einlädt.",
-      "kategorie": "Sport",
-      "zielgruppe": "Alle",
-      "eintritt": "spende",
-      "eintritt_beleg": "Eintritt frei! Spende erwünscht!",
-      "eintritt_confidence": "hoch",
-      "drinnen_draussen": null,
-      "quelle_name": "Furtner Freising",
-      "id": "47abf858cf9014cb",
-      "quellen_weitere": [
-        "https://www.furtner-freising.de/veranstaltung/forro-tanzabend/"
-      ],
-      "status": "vergangen",
-      "zuerst_gesehen": "2026-08-19",
-      "zuletzt_gesehen": "2026-09-02",
-      "manuell_bestaetigt": false,
-      "ausgebucht": false,
-      "dauertermin": false,
-      "besonderheit": null
-    },
-    {
       "titel": "Nahrungsergänzungsmittel – (Un)Sinn im Alter? - Vortrag",
       "beginn": "2026-11-05T18:30:00",
       "ende": "2026-11-05T18:30:00",
