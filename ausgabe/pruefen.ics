@@ -22,23 +22,4 @@ DTSTART:19701025T030000
 RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:57463acfa527e414@gratis-freising
-DTSTAMP:20261205T120613Z
-DTSTART;TZID=Europe/Berlin:20261205T090000
-DTEND;TZID=Europe/Berlin:20261205T160000
-SUMMARY:Holzwerken für Einsteiger*innen (vermutlich frei)
-LOCATION:Offene Werkstatt Freising — Schwalbenweg 1\, 85356\, Freising
-DESCRIPTION:Ein offener Abend für alle\, die Unterstützung bei Holzprojek
- ten benötigen – vom ersten bis zum fortgeschrittenen Projekt. Betreuend
- e Personen helfen bei der Umsetzung\, erklären Techniken und Werkzeuge un
- d stehen für Fragen zur Verfügung. Nur für Mitglieder und ehemalige Tei
- lnehmerinnen der Schreinern-für-Frauen-Kurse.\n\nEintritt: vermutlich kos
- tenfrei (Quelle nennt: unklar)\nSicherheit: niedrig\n\nKategorie: Sonstige
- s\nZielgruppe: Erwachsene\n\nQuelle: https://einfach-selber-machen.org/eve
- nt/holzwerken-fuer-einsteigerinnen/
-URL:https://einfach-selber-machen.org/event/holzwerken-fuer-einsteigerinnen
- /
-CATEGORIES:Sonstiges
-END:VEVENT
 END:VCALENDAR
