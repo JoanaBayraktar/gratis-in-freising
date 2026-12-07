@@ -23,31 +23,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:6bd952803544b4d1@gratis-freising
-DTSTAMP:20261206T120233Z
-DTSTART;TZID=Europe/Berlin:20261206T150000
-DTEND;TZID=Europe/Berlin:20261206T170000
-SUMMARY:Sankt Nikolaus im Weltwald
-LOCATION:Treffpunkt: Zentralpavillon im Weltwald\, nahe bei der Waldkirche 
- Oberberghausen — Treffpunkt: Zentralpavillon im Weltwald\, nahe bei der 
- Waldkirche Oberberghausen
-DESCRIPTION:Ein besonderer Nachmittag in der Vorweihnachtszeit mit dem Niko
- laus und Krampus. Es gibt einen kleinen Markt mit weihnachtlichen Holzkuns
- twerken\, exotischen Nadelbaumzweigen und Kinderpunsch. Ideal für Familie
- n und alle\, die die Vorweihnachtszeit im Wald erleben möchten.\n\nEintri
- tt: Eintritt frei (Quelle nennt: frei)\nBeleg: "Kategorieseite „vhs Frei
- sing — kostenfrei“"\nSicherheit: hoch\n\nVeranstalter: vhs Freising in
-  Kooperation mit dem Förderverein Weltwald und Erlebnispfad Freising e.V.
-  und Mittelschule Zolling\nKategorie: Fest\nZielgruppe: Familien\nDrinnen/
- Draussen: draussen\n\nQuelle: https://www.vhs-freising.org/p/fachbereiche/
- vhs-kostenfrei-633-CAT-KAT332
-URL:https://www.vhs-freising.org/p/fachbereiche/vhs-kostenfrei-633-CAT-KAT3
- 32
-CATEGORIES:Fest
-END:VEVENT
-BEGIN:VEVENT
 UID:a0e775cc011915ca@gratis-freising
-DTSTAMP:20261206T120233Z
+DTSTAMP:20261207T133922Z
 DTSTART;TZID=Europe/Berlin:20261207T190000
 DTEND;TZID=Europe/Berlin:20261207T190000
 SUMMARY:Solarstrom selbst erzeugen mit PV-Kleinstanlagen - ONLINE
@@ -68,7 +45,7 @@ CATEGORIES:Vortrag
 END:VEVENT
 BEGIN:VEVENT
 UID:635ef2072c914c18@gratis-freising
-DTSTAMP:20261206T120233Z
+DTSTAMP:20261207T133922Z
 DTSTART;TZID=Europe/Berlin:20261208T183000
 DTEND;TZID=Europe/Berlin:20261208T183000
 SUMMARY:Demografie vs. Geldbeutel: Warum wir über die Rente sprechen sollt
@@ -89,7 +66,7 @@ CATEGORIES:Vortrag
 END:VEVENT
 BEGIN:VEVENT
 UID:619fbcdba1cbbbf6@gratis-freising
-DTSTAMP:20261206T120233Z
+DTSTAMP:20261207T133922Z
 DTSTART;TZID=Europe/Berlin:20261211T190000
 DTEND;TZID=Europe/Berlin:20261211T210000
 SUMMARY:Vernissage Charly-Ann Cobdak: MaschinenSpiel
@@ -116,7 +93,7 @@ CATEGORIES:Kunst
 END:VEVENT
 BEGIN:VEVENT
 UID:0d13b49c0e7807ea@gratis-freising
-DTSTAMP:20261206T120233Z
+DTSTAMP:20261207T133922Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20270301
 SUMMARY:Ausstellung Charly-Ann Cobdak: MaschinenSpiel
@@ -142,7 +119,7 @@ CATEGORIES:Kunst
 END:VEVENT
 BEGIN:VEVENT
 UID:d024ca4fc3269f7c@gratis-freising
-DTSTAMP:20261206T120233Z
+DTSTAMP:20261207T133922Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20270301
 SUMMARY:Charly-Ann Cobdak: MaschinenSpiel
@@ -169,7 +146,7 @@ CATEGORIES:Kunst
 END:VEVENT
 BEGIN:VEVENT
 UID:eb82fc87c5d18335@gratis-freising
-DTSTAMP:20261206T120233Z
+DTSTAMP:20261207T133922Z
 DTSTART;TZID=Europe/Berlin:20261212T150000
 DTEND;TZID=Europe/Berlin:20261212T180000
 SUMMARY:Repair Café
@@ -190,7 +167,7 @@ CATEGORIES:Familie
 END:VEVENT
 BEGIN:VEVENT
 UID:0076af3e2a40bcc6@gratis-freising
-DTSTAMP:20261206T120233Z
+DTSTAMP:20261207T133922Z
 DTSTART;TZID=Europe/Berlin:20261217T200000
 DTEND;TZID=Europe/Berlin:20261217T200000
 SUMMARY:Weihnachtliches Kneipensingen

@@ -6428,6 +6428,38 @@
       "ausgebucht": false,
       "dauertermin": false,
       "besonderheit": null
+    },
+    {
+      "titel": "Irish Night mit der Paul Daly Band (Folk/Irish)",
+      "beginn": "2026-11-06T20:00:00",
+      "ende": "2026-11-06T20:00:00",
+      "ganztaegig": false,
+      "ort_name": "Furtnerbräu",
+      "ort_adresse": "Obere Hauptstr. 42, 85354 Freising",
+      "veranstalter": null,
+      "anmeldung_noetig": false,
+      "anmeldung_url": null,
+      "bild_url": "https://www.furtner-freising.de/wp-content/uploads/2026/03/688cab650c4d6_1754049381-scaled.jpg",
+      "quelle_url": "https://www.furtner-freising.de/veranstaltung/irish-night-mit-der-paul-daly-band-folk-irish/",
+      "beschreibung": "Eine Folkband mit irischem Touch, die seit 20 Jahren zusammen spielt. Die Band bietet eine Mischung aus traditionellen und modernen Klängen und ist auf verschiedenen Bühnen zu Hause.",
+      "kategorie": "Musik",
+      "zielgruppe": "Alle",
+      "eintritt": "spende",
+      "eintritt_beleg": "Eintritt frei! Um Spenden wird gebeten.",
+      "eintritt_confidence": "hoch",
+      "drinnen_draussen": null,
+      "quelle_name": "Furtner Freising",
+      "id": "e043902a8dd775c9",
+      "quellen_weitere": [
+        "https://www.furtner-freising.de/veranstaltung/abtanzparty-zu-rock-und-pop-querbeet/"
+      ],
+      "status": "vergangen",
+      "zuerst_gesehen": "2026-08-19",
+      "zuletzt_gesehen": "2026-09-02",
+      "manuell_bestaetigt": false,
+      "ausgebucht": false,
+      "dauertermin": false,
+      "besonderheit": null
     }
   ],
   "laeufe": []
