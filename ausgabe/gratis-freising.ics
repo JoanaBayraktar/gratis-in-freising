@@ -23,29 +23,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:a0e775cc011915ca@gratis-freising
-DTSTAMP:20261207T133922Z
-DTSTART;TZID=Europe/Berlin:20261207T190000
-DTEND;TZID=Europe/Berlin:20261207T190000
-SUMMARY:Solarstrom selbst erzeugen mit PV-Kleinstanlagen - ONLINE
-LOCATION:Live Online
-DESCRIPTION:Der Vortrag erklärt\, wie Balkonsolaranlagen funktionieren und
-  was bei der Anschaffung und Installation zu beachten ist. Auch Mieter kö
- nnen so eigenen Solarstrom erzeugen. Es werden Tipps für die Nutzung und 
- den Betrieb gegeben.\n\nEintritt: Eintritt frei (Quelle nennt: frei)\nBele
- g: "Kategorieseite „vhs Freising — kostenfrei“"\nSicherheit: hoch\n\
- nVeranstalter: vhs Freising in Kooperation mit der Energieberatung der Ver
- braucherzentrale Bayern e.V.\nKategorie: Vortrag\nZielgruppe: Alle\nDrinne
- n/Draussen: drinnen\n\nQuelle: https://www.vhs-freising.org/p/fachbereiche
- /vhs-kostenfrei-633-CAT-KAT332\nAuch bei: https://www.vhs-freising.org/p/f
- achbereiche/vhs-kostenfrei-633-CAT-KAT32
-URL:https://www.vhs-freising.org/p/fachbereiche/vhs-kostenfrei-633-CAT-KAT3
- 32
-CATEGORIES:Vortrag
-END:VEVENT
-BEGIN:VEVENT
 UID:635ef2072c914c18@gratis-freising
-DTSTAMP:20261207T133922Z
+DTSTAMP:20261208T143423Z
 DTSTART;TZID=Europe/Berlin:20261208T183000
 DTEND;TZID=Europe/Berlin:20261208T183000
 SUMMARY:Demografie vs. Geldbeutel: Warum wir über die Rente sprechen sollt
@@ -66,7 +45,7 @@ CATEGORIES:Vortrag
 END:VEVENT
 BEGIN:VEVENT
 UID:619fbcdba1cbbbf6@gratis-freising
-DTSTAMP:20261207T133922Z
+DTSTAMP:20261208T143423Z
 DTSTART;TZID=Europe/Berlin:20261211T190000
 DTEND;TZID=Europe/Berlin:20261211T210000
 SUMMARY:Vernissage Charly-Ann Cobdak: MaschinenSpiel
@@ -93,7 +72,7 @@ CATEGORIES:Kunst
 END:VEVENT
 BEGIN:VEVENT
 UID:0d13b49c0e7807ea@gratis-freising
-DTSTAMP:20261207T133922Z
+DTSTAMP:20261208T143423Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20270301
 SUMMARY:Ausstellung Charly-Ann Cobdak: MaschinenSpiel
@@ -119,7 +98,7 @@ CATEGORIES:Kunst
 END:VEVENT
 BEGIN:VEVENT
 UID:d024ca4fc3269f7c@gratis-freising
-DTSTAMP:20261207T133922Z
+DTSTAMP:20261208T143423Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20270301
 SUMMARY:Charly-Ann Cobdak: MaschinenSpiel
@@ -146,7 +125,7 @@ CATEGORIES:Kunst
 END:VEVENT
 BEGIN:VEVENT
 UID:eb82fc87c5d18335@gratis-freising
-DTSTAMP:20261207T133922Z
+DTSTAMP:20261208T143423Z
 DTSTART;TZID=Europe/Berlin:20261212T150000
 DTEND;TZID=Europe/Berlin:20261212T180000
 SUMMARY:Repair Café
@@ -167,7 +146,7 @@ CATEGORIES:Familie
 END:VEVENT
 BEGIN:VEVENT
 UID:0076af3e2a40bcc6@gratis-freising
-DTSTAMP:20261207T133922Z
+DTSTAMP:20261208T143423Z
 DTSTART;TZID=Europe/Berlin:20261217T200000
 DTEND;TZID=Europe/Berlin:20261217T200000
 SUMMARY:Weihnachtliches Kneipensingen
