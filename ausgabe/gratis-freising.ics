@@ -23,29 +23,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:635ef2072c914c18@gratis-freising
-DTSTAMP:20261208T143423Z
-DTSTART;TZID=Europe/Berlin:20261208T183000
-DTEND;TZID=Europe/Berlin:20261208T183000
-SUMMARY:Demografie vs. Geldbeutel: Warum wir über die Rente sprechen sollt
- en! - ONLINE
-LOCATION:Live Online
-DESCRIPTION:Die Veranstaltung beleuchtet die Herausforderungen der staatlic
- hen Rente und der demografischen Entwicklung. Es werden Lösungsansätze f
- ür die private Vorsorge und den Vermögensaufbau diskutiert. Zudem wird g
- ezeigt\, wie die Digitalisierung die Altersvorsorge erleichtern kann.\n\nE
- intritt: Eintritt frei (Quelle nennt: frei)\nBeleg: "Kategorieseite „vhs
-  Freising — kostenfrei“"\nSicherheit: hoch\n\nVeranstalter: vhs Freisi
- ng in Kooperation mit dem Bayerischen Volkshochschulverband\nKategorie: Vo
- rtrag\nZielgruppe: Erwachsene\nDrinnen/Draussen: drinnen\n\nQuelle: https:
- //www.vhs-freising.org/p/fachbereiche/vhs-kostenfrei-633-CAT-KAT332
-URL:https://www.vhs-freising.org/p/fachbereiche/vhs-kostenfrei-633-CAT-KAT3
- 32
-CATEGORIES:Vortrag
-END:VEVENT
-BEGIN:VEVENT
 UID:619fbcdba1cbbbf6@gratis-freising
-DTSTAMP:20261208T143423Z
+DTSTAMP:20261209T165427Z
 DTSTART;TZID=Europe/Berlin:20261211T190000
 DTEND;TZID=Europe/Berlin:20261211T210000
 SUMMARY:Vernissage Charly-Ann Cobdak: MaschinenSpiel
@@ -72,7 +51,7 @@ CATEGORIES:Kunst
 END:VEVENT
 BEGIN:VEVENT
 UID:0d13b49c0e7807ea@gratis-freising
-DTSTAMP:20261208T143423Z
+DTSTAMP:20261209T165427Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20270301
 SUMMARY:Ausstellung Charly-Ann Cobdak: MaschinenSpiel
@@ -98,7 +77,7 @@ CATEGORIES:Kunst
 END:VEVENT
 BEGIN:VEVENT
 UID:d024ca4fc3269f7c@gratis-freising
-DTSTAMP:20261208T143423Z
+DTSTAMP:20261209T165427Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20270301
 SUMMARY:Charly-Ann Cobdak: MaschinenSpiel
@@ -125,7 +104,7 @@ CATEGORIES:Kunst
 END:VEVENT
 BEGIN:VEVENT
 UID:eb82fc87c5d18335@gratis-freising
-DTSTAMP:20261208T143423Z
+DTSTAMP:20261209T165427Z
 DTSTART;TZID=Europe/Berlin:20261212T150000
 DTEND;TZID=Europe/Berlin:20261212T180000
 SUMMARY:Repair Café
@@ -146,7 +125,7 @@ CATEGORIES:Familie
 END:VEVENT
 BEGIN:VEVENT
 UID:0076af3e2a40bcc6@gratis-freising
-DTSTAMP:20261208T143423Z
+DTSTAMP:20261209T165427Z
 DTSTART;TZID=Europe/Berlin:20261217T200000
 DTEND;TZID=Europe/Berlin:20261217T200000
 SUMMARY:Weihnachtliches Kneipensingen
