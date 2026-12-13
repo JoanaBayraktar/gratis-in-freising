@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:0d13b49c0e7807ea@gratis-freising
-DTSTAMP:20261212T182402Z
+DTSTAMP:20261213T175505Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20270301
 SUMMARY:Ausstellung Charly-Ann Cobdak: MaschinenSpiel
@@ -50,7 +50,7 @@ CATEGORIES:Kunst
 END:VEVENT
 BEGIN:VEVENT
 UID:d024ca4fc3269f7c@gratis-freising
-DTSTAMP:20261212T182402Z
+DTSTAMP:20261213T175505Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20270301
 SUMMARY:Charly-Ann Cobdak: MaschinenSpiel
@@ -76,29 +76,8 @@ URL:https://www.schafhof-kunstforum.de/Aktuell/Veranstaltungskalender/Charl
 CATEGORIES:Kunst
 END:VEVENT
 BEGIN:VEVENT
-UID:eb82fc87c5d18335@gratis-freising
-DTSTAMP:20261212T182402Z
-DTSTART;TZID=Europe/Berlin:20261212T150000
-DTEND;TZID=Europe/Berlin:20261212T180000
-SUMMARY:Repair Café
-LOCATION:Freising Vötting — Bachstraße 8\, Vötting
-DESCRIPTION:Bei diesem Repair Café können defekte Geräte\, Fahrräder od
- er Elektronik gemeinsam repariert werden. Ziel ist es\, die Lebensdauer vo
- n Gegenständen zu verlängern und Ressourcen zu schonen. Neben Kaffee und
-  Kuchen gibt es die Möglichkeit\, sich auszutauschen und voneinander zu l
- ernen.\n\nEintritt: Eintritt frei (Quelle nennt: frei)\nBeleg: "Kategories
- eite „vhs Freising — kostenfrei“"\nSicherheit: hoch\n\nVeranstalter:
-  Freischenk e.V. in Kooperation mit vhs Freising\nKategorie: Familie\nZiel
- gruppe: Alle\nDrinnen/Draussen: drinnen\n\nQuelle: https://www.vhs-freisin
- g.org/p/fachbereiche/vhs-kostenfrei-633-CAT-KAT332\nAuch bei: https://www.
- vhs-freising.org/p/fachbereiche/vhs-kostenfrei-633-CAT-KAT32
-URL:https://www.vhs-freising.org/p/fachbereiche/vhs-kostenfrei-633-CAT-KAT3
- 32
-CATEGORIES:Familie
-END:VEVENT
-BEGIN:VEVENT
 UID:0076af3e2a40bcc6@gratis-freising
-DTSTAMP:20261212T182402Z
+DTSTAMP:20261213T175505Z
 DTSTART;TZID=Europe/Berlin:20261217T200000
 DTEND;TZID=Europe/Berlin:20261217T200000
 SUMMARY:Weihnachtliches Kneipensingen
