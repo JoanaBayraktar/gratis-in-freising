@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:0d13b49c0e7807ea@gratis-freising
-DTSTAMP:20261217T095847Z
+DTSTAMP:20261218T094415Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20270301
 SUMMARY:Ausstellung Charly-Ann Cobdak: MaschinenSpiel
@@ -50,7 +50,7 @@ CATEGORIES:Kunst
 END:VEVENT
 BEGIN:VEVENT
 UID:d024ca4fc3269f7c@gratis-freising
-DTSTAMP:20261217T095847Z
+DTSTAMP:20261218T094415Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20270301
 SUMMARY:Charly-Ann Cobdak: MaschinenSpiel
@@ -74,25 +74,5 @@ URL:https://www.schafhof-kunstforum.de/Aktuell/Veranstaltungskalender/Charl
  5.20%2C2615.28%2C2615.27%2C2615.19%2C2615.26%2C2615.21%2C2615.22%2C2615.14
  %2C2615.68&max=25
 CATEGORIES:Kunst
-END:VEVENT
-BEGIN:VEVENT
-UID:0076af3e2a40bcc6@gratis-freising
-DTSTAMP:20261217T095847Z
-DTSTART;TZID=Europe/Berlin:20261217T200000
-DTEND;TZID=Europe/Berlin:20261217T200000
-SUMMARY:Weihnachtliches Kneipensingen
-LOCATION:Furtnerbräu — Obere Hauptstr. 42\, 85354 Freising
-DESCRIPTION:Ein weihnachtliches Kneipensingen mit „Massenkaraoke“ zu Li
- vemusik. Unterstützt von Elli\, Tina & Johannes – ein geselliger Abend 
- mit weihnachtlichen Klängen.\n\nEintritt: Eintritt frei (Quelle nennt: fr
- ei)\nBeleg: "Keine Preisangabe auf der Seite. Annahme laut quellen.yml: be
- i „Furtner Freising“ gilt dann „frei“."\nSicherheit: hoch\n\nKateg
- orie: Musik\nZielgruppe: Alle\n\nQuelle: https://www.furtner-freising.de/v
- eranstaltung/weihnachtliches-kneipensingen/\nAuch bei: https://www.furtner
- -freising.de/veranstaltung/open-latin-abend/\nBild: https://www.furtner-fr
- eising.de/wp-content/uploads/2026/04/IMG_4448.jpg
-URL:https://www.furtner-freising.de/veranstaltung/weihnachtliches-kneipensi
- ngen/
-CATEGORIES:Musik
 END:VEVENT
 END:VCALENDAR
